@@ -1,36 +1,11 @@
----
-license: apache-2.0
-base_model:
-  - Qwen/Qwen4-35B-A3B
-  - ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
-  - nokeepai/Qwen4-35B-A3B-Unbound
-library_name: gguf
-pipeline_tag: text-generation
-language:
-  - en
-  - zh
-  - multilingual
-tags:
-  - qwen4
-  - moe
-  - gguf
-  - llama-cpp
-  - long-context
-  - 256k
-  - 512k
-  - coding
-  - agent
-  - anti-slop
-  - null-space
-  - qingblue
----
-
 # Qwen4-35B-A3B-ZeroSpine-256K
 ### Surgical Zero-LoRA `Q8_0`-Spine MoE + Coding-Null-Space `Q6_K` Head for 256K–512K Single-24GB Engineering
 
 **By 青蓝 (QingBlue · [@qingblue-ai](https://github.com/qingblue-ai) · [qing.blue](https://qing.blue))** · **Apache-2.0 Clean-Room Release**
 
-[**Interactive 256K–512K VRAM & Benchmark Space →**](https://huggingface.co/spaces/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-Demo) · [**`gguf-zerospine-toolkit` (Patcher + `-95%` NVMe Preload) →**](https://github.com/qingblue-ai/gguf-zerospine-toolkit) · [**Release Kit & Clean-Room 4B Recipes →**](https://github.com/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K)
+**Language**: **English** | [**简体中文 (`README_ZH.md`)**](./README_ZH.md)
+
+[**▶ 96s Technical Video (YouTube) →**](https://youtu.be/HKHZ6yNiJ9I) · [**🤗 Hugging Face GGUF Weights (38.9 GB) →**](https://huggingface.co/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K) · [**Interactive 256K–512K VRAM Space →**](https://huggingface.co/spaces/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-Demo) · [**`gguf-zerospine-toolkit` (`-95%` NVMe Preload) →**](https://github.com/qingblue-ai/gguf-zerospine-toolkit)
 
 ![QingBlue Qwen4-35B-A3B-ZeroSpine-256K Benchmarks](./assets/zerospine-hero-benchmarks.svg)
 
