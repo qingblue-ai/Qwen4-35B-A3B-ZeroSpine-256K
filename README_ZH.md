@@ -22,7 +22,7 @@ tags:
 
 **出品：天青色 (QingBlue · [@qingblue-ai](https://github.com/qingblue-ai) · [qing.blue](https://qing.blue))** · **Apache-2.0 净室开源协议**
 
-> **魔搭首发仓库说明**：天青色官方组织空间 `qingblue-ai` 正在魔搭社区建组审核中；为方便国内开发者第一时间直连拉取，首期于创始人个人空间 [`chrislwp/Qwen4-35B-A3B-ZeroSpine-256K`](https://modelscope.cn/models/chrislwp/Qwen4-35B-A3B-ZeroSpine-256K) 先行公开上架，组织过审后将同步迁入/镜像至 `qingblue-ai`。
+> **魔搭官方旗舰仓库**：本仓库隶属 **天青色 (QingBlue · [modelscope.cn/organization/qingblue-ai](https://www.modelscope.cn/organization/qingblue-ai))** 官方组织空间，提供国内骨干网满速直连与 GGUF Split-2 开箱自愈加载支持（官网：[https://qing.blue](https://qing.blue)）。
 
 **语言**：**简体中文** | [**English (`README_EN.md`)**](./README_EN.md)
 
@@ -55,7 +55,7 @@ tags:
 ### 1. 使用魔搭 CLI 一键满速拉取权重
 ```bash
 pip install -U modelscope
-modelscope download --model chrislwp/Qwen4-35B-A3B-ZeroSpine-256K --local_dir ./Qwen4-35B-A3B-ZeroSpine-256K
+modelscope download --model qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K --local_dir ./Qwen4-35B-A3B-ZeroSpine-256K
 cd ./Qwen4-35B-A3B-ZeroSpine-256K
 bash ./setup_gguf_shards.sh
 ```

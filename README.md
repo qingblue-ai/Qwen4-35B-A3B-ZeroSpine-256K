@@ -1,9 +1,33 @@
+---
+license: apache-2.0
+base_model:
+  - Qwen/Qwen4-35B-A3B
+  - ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+  - nokeepai/Qwen4-35B-A3B-Unbound
+library_name: gguf
+pipeline_tag: text-generation
+language:
+  - en
+  - zh
+  - multilingual
+tags:
+  - qwen4
+  - moe
+  - gguf
+  - llama-cpp
+  - long-context
+  - 256k
+  - 512k
+  - coding
+  - agent
+---
+
 # Qwen4-35B-A3B-ZeroSpine-256K
 ### Surgical Zero-LoRA `Q8_0`-Spine MoE + Coding-Null-Space `Q6_K` Head for 256K–512K Single-24GB Engineering
 
 **By 天青色 (QingBlue · [@qingblue-ai](https://github.com/qingblue-ai) · [qing.blue](https://qing.blue))** · **Apache-2.0 Clean-Room Release**
 
-[**Interactive 256K–512K VRAM & Benchmark Space →**](https://huggingface.co/spaces/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-Demo) · [**`gguf-zerospine-toolkit` (Patcher + `-95%` NVMe Preload) →**](https://github.com/qingblue-ai/gguf-zerospine-toolkit) · [**Release Kit & Clean-Room 4B Recipes →**](https://github.com/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K)
+[**ModelScope Official Repo (魔搭国内满速仓) →**](https://modelscope.cn/models/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K) · [**Interactive 256K–512K VRAM & Benchmark Space →**](https://huggingface.co/spaces/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-Demo) · [**`gguf-zerospine-toolkit` (Patcher + `-95%` NVMe Preload) →**](https://github.com/qingblue-ai/gguf-zerospine-toolkit) · [**Release Kit & Clean-Room 4B Recipes →**](https://github.com/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K)
 
 ![QingBlue Qwen4-35B-A3B-ZeroSpine-256K Benchmarks](./assets/zerospine-hero-benchmarks.svg)
 
