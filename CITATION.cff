@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: "If you use Qwen4-35B-A3B-ZeroSpine-256K or its surgical recipes in your work, please cite it as below."
-title: "Qwen4-35B-A3B-ZeroSpine-256K: Surgical Zero-LoRA Q8_0-Spine Baking and Coding-Null-Space Output Graft for 256K-512K Single-GPU Inference"
+message: "If you use this model or systems toolkit, please cite it using the metadata below."
+title: "Qwen4-35B-A3B-ZeroSpine-256K"
+type: software
 authors:
-  - name: "QingBlue AI (青蓝)"
+  - name: "QingBlue (天青色) Open-Source Research Lab"
     website: "https://qing.blue"
-date-released: "2026-12-12"
-version: "1.0.0"
-license: "Apache-2.0"
-repository-code: "https://github.com/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K"
+license: Apache-2.0
+date-released: "2026-12-13"
 url: "https://huggingface.co/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K"
+repository-code: "https://github.com/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K"

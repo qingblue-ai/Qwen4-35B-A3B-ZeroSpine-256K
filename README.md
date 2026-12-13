@@ -1,11 +1,9 @@
 # Qwen4-35B-A3B-ZeroSpine-256K
 ### Surgical Zero-LoRA `Q8_0`-Spine MoE + Coding-Null-Space `Q6_K` Head for 256K–512K Single-24GB Engineering
 
-**By 青蓝 (QingBlue · [@qingblue-ai](https://github.com/qingblue-ai) · [qing.blue](https://qing.blue))** · **Apache-2.0 Clean-Room Release**
+**By 天青色 (QingBlue · [@qingblue-ai](https://github.com/qingblue-ai) · [qing.blue](https://qing.blue))** · **Apache-2.0 Clean-Room Release**
 
-**Language**: **English** | [**简体中文 (`README_ZH.md`)**](./README_ZH.md)
-
-[**▶ 96s Technical Video (YouTube) →**](https://youtu.be/HKHZ6yNiJ9I) · [**🤗 Hugging Face GGUF Weights (38.9 GB) →**](https://huggingface.co/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K) · [**Interactive 256K–512K VRAM Space →**](https://huggingface.co/spaces/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-Demo) · [**`gguf-zerospine-toolkit` (`-95%` NVMe Preload) →**](https://github.com/qingblue-ai/gguf-zerospine-toolkit)
+[**Interactive 256K–512K VRAM & Benchmark Space →**](https://huggingface.co/spaces/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-Demo) · [**`gguf-zerospine-toolkit` (Patcher + `-95%` NVMe Preload) →**](https://github.com/qingblue-ai/gguf-zerospine-toolkit) · [**Release Kit & Clean-Room 4B Recipes →**](https://github.com/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K)
 
 ![QingBlue Qwen4-35B-A3B-ZeroSpine-256K Benchmarks](./assets/zerospine-hero-benchmarks.svg)
 
@@ -81,7 +79,8 @@ Across all `120` tasks (`dev_val_v2 N=24` + first-unlock `blind_holdout_v2 N=64`
 git clone https://github.com/qingblue-ai/gguf-zerospine-toolkit.git
 cd gguf-zerospine-toolkit && make
 
-# 2. Launch 256K server (add --cmoe 0 and -c 524288 for 512K on 24GB VRAM)
+# 2. Link split-2 companion shard (for out-of-the-box llama-cli / Ollama) & launch 256K server
+bash ./setup_gguf_shards.sh
 LD_PRELOAD=./libgguf_ple_thp_preload.so llama-server \
   -m ./Qwen4-35B-A3B-ZeroSpine-256K-IQ3_S-00001-of-00002.gguf \
   --ple ./Qwen4-35B-A3B-ngram-Q8_0.gguf \
@@ -97,7 +96,7 @@ LD_PRELOAD=./libgguf_ple_thp_preload.so llama-server \
 
 ### Option B: `Ollama` Import
 ```bash
-ollama create qingblue-zerospine-256k -f Modelfile
+bash ./setup_gguf_shards.sh && ollama create qingblue-zerospine-256k -f Modelfile
 ollama run qingblue-zerospine-256k
 ```
 
@@ -115,7 +114,7 @@ Released under **Apache-2.0**. Built upon `Qwen/Qwen4-35B-A3B` (Alibaba Qwen Tea
 ```bibtex
 @misc{qingblue2026zerospine,
   title   = {Qwen4-35B-A3B-ZeroSpine-256K: Surgical Zero-LoRA Q8_0-Spine Baking and Coding-Null-Space Output Graft for 256K-512K Single-GPU Inference},
-  author  = {QingBlue AI (青蓝)},
+  author  = {QingBlue AI (天青色)},
   year    = {2026},
   url     = {https://huggingface.co/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K}
 }
