@@ -3,9 +3,10 @@ message: "If you use this model or systems toolkit, please cite it using the met
 title: "Qwen4-35B-A3B-ZeroSpine-256K"
 type: software
 authors:
-  - name: "QingBlue (天青色) Open-Source Research Lab"
+  - name: "QingBlue Open-Source Research Lab"
     website: "https://qing.blue"
+version: "1.3.0"
 license: Apache-2.0
-date-released: "2026-12-13"
+date-released: "2026-12-23"
 url: "https://huggingface.co/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K"
 repository-code: "https://github.com/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-256K"
